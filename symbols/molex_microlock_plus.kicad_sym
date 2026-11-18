@@ -45,7 +45,7 @@
 				(justify bottom)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "https://www.molex.com/pdm_docs/sd/5054481071_sd.pdf"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
