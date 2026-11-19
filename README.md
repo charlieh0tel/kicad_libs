@@ -13,17 +13,24 @@ and changed together, in one commit.
 
 ## Use from a board's repository
 
-Clone this repository beside the board's, so both sit in one directory.
-In the board's `sym-lib-table` and `fp-lib-table`, give each library by
-its path from the KiCad project, with one `..` for each level the
-project is below that directory:
+As a git submodule beside the KiCad project, so nothing the board uses
+is outside its repository.  On AllSpice, a relative URL takes the
+board's own host and access:
 
 ```
-(lib (name "molex_microlock_plus")(type "KiCad")(uri "${KIPRJMOD}/../../kicadlib/symbols/molex_microlock_plus.kicad_sym")(options "")(descr ""))
-(lib (name "molex_microlock_plus")(type "KiCad")(uri "${KIPRJMOD}/../../kicadlib/footprints/molex_microlock_plus.pretty")(options "")(descr ""))
+git submodule add -b main ../kicadlib.git kicadlib
+```
+
+In the board's `sym-lib-table` and `fp-lib-table`, give each library by
+its path from the KiCad project:
+
+```
+(lib (name "molex_microlock_plus")(type "KiCad")(uri "${KIPRJMOD}/kicadlib/symbols/molex_microlock_plus.kicad_sym")(options "")(descr ""))
+(lib (name "molex_microlock_plus")(type "KiCad")(uri "${KIPRJMOD}/kicadlib/footprints/molex_microlock_plus.pretty")(options "")(descr ""))
 ```
 
 A footprint names its model by its path from the footprint's own
 library directory, `../../3dmodels/NAME.3dshapes/PART.stp`, which KiCad
 resolves through the board's `fp-lib-table`: a board needs no path
-variable for the models.
+variable for the models.  That path stays inside this repository, and
+so inside the board's.
