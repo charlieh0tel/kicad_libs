@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Value" "5054481071"
-			(at -7.62 -15.24 0)
+			(at -7.62 -7.62 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -118,7 +118,7 @@
 		(symbol "5054481071_0_0"
 			(rectangle
 				(start -7.62 10.16)
-				(end 7.62 -12.7)
+				(end 7.62 -5.08)
 				(stroke
 					(width 0.254)
 					(type default)
@@ -300,42 +300,6 @@
 					)
 				)
 				(number "10"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -12.7 -7.62 0)
-				(length 5.08)
-				(name "SHIELD1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "S1"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-			)
-			(pin passive line
-				(at -12.7 -10.16 0)
-				(length 5.08)
-				(name "SHIELD2"
-					(effects
-						(font
-							(size 1.016 1.016)
-						)
-					)
-				)
-				(number "S2"
 					(effects
 						(font
 							(size 1.016 1.016)
