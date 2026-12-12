@@ -1,30 +1,60 @@
-# KiCad libraries by charlieh0tel@
+# kicad_libs
 
-Personal KiCad symbol, footprint, and 3D model libraries, split out of
-[ee_stuff](https://github.com/charlieh0tel/ee_stuff) with history.
+charlieh0tel@'s KiCad symbols, footprints and 3D models, with the parts'
+datasheets.  A part's symbol, footprint, model and datasheet are added
+and changed together, in one commit.
 
-| Library                | Symbols                         | Footprints                     |
-|------------------------|---------------------------------|--------------------------------|
-| `ch`                   | `ch.kicad_sym`                  | `ch.pretty`                    |
-| `candlelight`          | `candlelight.kicad_sym`         | `candlelight.pretty`           |
-| `molex_microlock_plus` | `molex_microlock_plus.kicad_sym`| `molex_microlock_plus.pretty`  |
+| Path | What |
+|---|---|
+| `symbols/NAME.kicad_sym` | a symbol library |
+| `footprints/NAME.pretty/` | its footprints |
+| `3dmodels/NAME.3dshapes/` | their models |
+| `datasheets/VENDOR/` | the parts' datasheets and drawings, as PDF, by maker |
+| `tools/` | helper scripts |
 
-3D models live in `3dmodels/`.
+| Library | What |
+|---|---|
+| `ch` | assorted parts |
+| `candlelight` | from [candleLightFD](https://github.com/linux-automation/candleLightFD) |
+| `molex_microlock_plus` | Molex Micro-Lock Plus connectors |
 
-## Setup
+Models and datasheets are in Git LFS: install `git-lfs` before cloning.
 
-1. Clone this repo anywhere.
-2. In KiCad, *Preferences → Configure Paths*, add `CH_KICAD` pointing at
-   the clone.
-3. In *Preferences → Manage Symbol/Footprint Libraries* (Global), add each
-   library with a URI like `${CH_KICAD}/ch.kicad_sym` and
-   `${CH_KICAD}/ch.pretty`.
+A footprint names its model by its path from the footprint's own
+library directory, `../../3dmodels/NAME.3dshapes/PART.stp`, which KiCad
+resolves through the `fp-lib-table` entry the footprint came from: no
+path variable is needed for the models.
 
-Footprints reference their 3D models as `${CH_KICAD}/3dmodels/...`, so the
-variable must be set for the 3D viewer and STEP export to find them.
+## Use globally
+
+Clone this repository, add a path variable `CH_KICAD` pointing at it
+(*Preferences → Configure Paths*), and add each library to the global
+tables:
+
+```
+(lib (name "ch")(type "KiCad")(uri "${CH_KICAD}/symbols/ch.kicad_sym")(options "")(descr ""))
+(lib (name "ch")(type "KiCad")(uri "${CH_KICAD}/footprints/ch.pretty")(options "")(descr ""))
+```
+
+## Use from a board's repository
+
+As a git submodule beside the KiCad project, so nothing the board uses
+is outside its repository:
+
+```
+git submodule add -b main git@github.com:charlieh0tel/kicad_libs.git kicad_libs
+```
+
+In the board's `sym-lib-table` and `fp-lib-table`, give each library by
+its path from the KiCad project:
+
+```
+(lib (name "ch")(type "KiCad")(uri "${KIPRJMOD}/kicad_libs/symbols/ch.kicad_sym")(options "")(descr ""))
+(lib (name "ch")(type "KiCad")(uri "${KIPRJMOD}/kicad_libs/footprints/ch.pretty")(options "")(descr ""))
+```
 
 ## Tools
 
-- `junction.py N RADIUS [-w WIDTH] [-a START_DEG] [-k]`: prints the
-  coordinates of N evenly spaced radial lines (or polygons of width WIDTH),
-  e.g. for the RF junction footprints. `-k` flips Y for KiCad.
+- `tools/junction.py N RADIUS [-w WIDTH] [-a START_DEG] [-k]`: prints
+  the coordinates of N evenly spaced radial lines (or polygons of width
+  WIDTH), e.g. for the RF junction footprints.  `-k` flips Y for KiCad.

@@ -65,7 +65,7 @@
     (solder_mask_margin 0.102) (tstamp 9d05c45a-0651-44dd-846d-780acf430335))
   (pad "16" smd roundrect (at 2.475 -4.445) (size 1.97 0.6) (layers "F.Cu" "F.Paste" "F.Mask") (roundrect_rratio 0.07)
     (solder_mask_margin 0.102) (tstamp aa70d654-238d-4e5f-8a3b-24e2ca9c544e))
-  (model "${CH_KICAD}/3dmodels/SOIC127P600X175-16N.step"
+  (model "../../3dmodels/ch.3dshapes/SOIC127P600X175-16N.step"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz -90 0 0))

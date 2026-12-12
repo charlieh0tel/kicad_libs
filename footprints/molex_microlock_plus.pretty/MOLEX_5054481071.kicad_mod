@@ -221,7 +221,7 @@
       )
     )
   )
-  (model "${CH_KICAD}/3dmodels/5054481071.stp"
+  (model "../../3dmodels/molex_microlock_plus.3dshapes/5054481071.stp"
     (offset (xyz 86.81 -24.7 500))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 180))
