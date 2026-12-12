@@ -65,7 +65,7 @@
     (thermal_bridge_angle 45) (tstamp f6cb99a9-0a6b-4927-b72a-4659f9f97613))
   (pad "9" smd roundrect (at -4.155 2.7) (size 2 5) (layers "B.Cu" "B.Paste" "B.Mask") (roundrect_rratio 0.25)
     (thermal_bridge_angle 45) (tstamp 8693fbca-9133-418d-baa1-0580c450d744))
-  (model "/home/jma/Downloads/61800924823 (rev1).stp"
+  (model "${CH_KICAD}/3dmodels/Wurth_61800924823.stp"
     (offset (xyz 0 5.3 -0.85))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))
