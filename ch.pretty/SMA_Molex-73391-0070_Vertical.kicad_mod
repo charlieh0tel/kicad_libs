@@ -34,7 +34,7 @@
   (pad "2" thru_hole circle (at 2.54 -2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask) (tstamp a8e1a466-9dfc-45fd-bab5-711023ac0a7a))
   (pad "2" thru_hole circle (at 2.54 2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask) (tstamp c2cf22bb-f598-44de-a9d9-44021fcb091b))
   (pad "2" thru_hole circle (at -2.54 -2.54) (size 2.25 2.25) (drill 1.5) (layers *.Cu *.Mask) (tstamp c8c69e32-43fb-4c14-a763-e7f057e027b9))
-  (model "/home/ch/src/ee_stuff/kicad/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
+  (model "${CH_KICAD}/3dmodels/SMA_Molex_73391-0070_Vertical.stp"
     (offset (xyz 0 0 0))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 0))

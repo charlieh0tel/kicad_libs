@@ -775,7 +775,7 @@
 		(thermal_bridge_angle 45)
 		(uuid "34354c35-b11e-4699-b011-31689b3ba4f8")
 	)
-	(model "/home/ch/src/ee_stuff/kicad/3dmodels/m20-7812045.stp"
+	(model "${CH_KICAD}/3dmodels/m20-7812045.stp"
 		(offset
 			(xyz -24.13 0 0)
 		)

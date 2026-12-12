@@ -108,7 +108,7 @@
   (pad "3" smd oval (at 3.400001 0.000045) (size 1.3208 2.5146) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp 8887f617-1189-472a-8b02-da283f666691))
   (pad "4" smd oval (at -0.299999 -7.299955) (size 1.3208 2.8194) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp c9a5d93b-4bf8-4529-92f4-421f7a39bbea))
   (pad "5" smd oval (at 9.600001 -7.299955) (size 1.3208 2.8194) (layers "F.Cu" "F.Paste" "F.Mask") (tstamp fcb16955-f19f-4126-9de5-e6ea1230d031))
-  (model "/home/ch/src/ee_stuff/kicad/3dmodels/54-00127.STEP"
+  (model "${CH_KICAD}/3dmodels/54-00127.STEP"
     (offset (xyz 3.25 20.25 2.5))
     (scale (xyz 1 1 1))
     (rotate (xyz 0 0 90))
