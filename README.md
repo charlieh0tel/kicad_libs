@@ -25,5 +25,6 @@ variable must be set for the 3D viewer and STEP export to find them.
 
 ## Tools
 
-- `junction.py`: generates evenly spaced radial lines (e.g. for star
-  junction footprints). Run with `uv run --script junction.py --help`.
+- `junction.py N RADIUS [-w WIDTH] [-a START_DEG] [-k]`: prints the
+  coordinates of N evenly spaced radial lines (or polygons of width WIDTH),
+  e.g. for the RF junction footprints. `-k` flips Y for KiCad.
